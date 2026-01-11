@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartão de Visita Digital | 2026</title>
+    <link href="fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --bg: #0f172a;
+            --card: #1e293b;
+            --text: #f8fafc;
+            --text-dim: #94a3b8;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+
+        .profile-pic {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 3px solid var(--primary);
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.4);
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+
+        h1 { font-size: 22px; font-weight: 800; margin: 0; }
+        p.bio { color: var(--text-dim); font-size: 14px; margin: 10px 0 30px; text-align: center; }
+
+        .links-container {
+            width: 100%;
+            max-width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-item {
+            background: var(--card);
+            padding: 18px;
+            border-radius: 16px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.3s;
+            border: 1px solid rgba(255,255,255,0.05);
+            text-align: center;
+        }
+
+        .link-item:hover {
+            transform: translateY(-3px);
+            background: var(--primary);
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3);
+        }
+
+        .link-item i { margin-right: 10px; }
+
+        /* Botão Destaque (Agendamento) */
+        .featured {
+            background: var(--primary);
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+        }
+
+        .footer { margin-top: auto; padding-top: 40px; font-size: 11px; color: var(--text-dim); }
+    </style>
+</head>
+<body>
+
+    <!-- Substitua pela sua foto -->
+    <img src="via.placeholder.com" alt="Sua Foto" class="profile-pic">
+
+    <h1>Seu Nome / Sua Empresa</h1>
+    <p class="bio">Especialista em Soluções Digitais • 2026</p>
+
+    <div class="links-container">
+        
+        <!-- AGENDAMENTO -->
+        <a href="calendly.com" target="_blank" class="link-item featured">
+            🗓️ Agendar Horário
+        </a>
+
+        <!-- WHATSAPP -->
+        <a href="wa.me" target="_blank" class="link-item">
+            💬 Conversar no WhatsApp
+        </a>
+
+        <!-- LOCALIZAÇÃO (Google Maps) -->
+        <a href="goo.gl" target="_blank" class="link-item">
+            📍 Ver Localização
+        </a>
+
+        <!-- INSTAGRAM -->
+        <a href="instagram.com" target="_blank" class="link-item">
+            📸 Siga no Instagram
+        </a>
+
+    </div>
+
+    <div class="footer">
+        © 2026 • Todos os direitos reservados.
+    </div>
+
+</body>
+</html>
